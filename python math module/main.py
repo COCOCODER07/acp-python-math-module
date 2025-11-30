@@ -1,0 +1,10 @@
+import math
+angle = float(input("Enter an angle in degrees: "))
+radians = math.radians(angle)
+sin_value = math.sin(radians)
+cos_value = math.cos(radians)
+tan_value = math.tan(radians)
+print(f"\nFor angle {angle}°:")
+print(f"sin = {sin_value}")
+print(f"cos = {cos_value}")
+print(f"tan = {tan_value}")
